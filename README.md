@@ -4,17 +4,17 @@
 
 Настройте текст, интервал и длительность публикации через меню бота. Расписание хранится в локальной базе данных. Используйте бота только в чатах, где у вас есть разрешение на размещение рекламы.
 
-**[<kbd>Установка</kbd>](#установка-и-настройка)** · [<kbd>Настройки</kbd>](#настройки-расписания) · [<kbd>Код</kbd>](#структура-проекта)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-ustanovka-46a6.svg" alt="Установка" align="middle">](#установка-и-настройка) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-nastroyki-cf17.svg" alt="Настройки" align="middle">](#настройки-расписания) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-kod-e486.svg" alt="Код" align="middle">](#структура-проекта)
 
 ## Установка и настройка
 
-Установите зависимости в отдельном окружении Python. В [<kbd>requirements.txt</kbd>](requirements.txt) закреплены версии aiogram, aiosqlite и python-dotenv.
+Установите зависимости в отдельном окружении Python. В [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-requirements-txt-b1eb.svg" alt="requirements.txt" align="middle">](requirements.txt) закреплены версии aiogram, aiosqlite и python-dotenv.
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-Создайте бота через [<kbd>BotFather</kbd>](https://t.me/BotFather) командой `/newbot`. Задайте `BOT_TOKEN` в локальной копии `config.py`. Не публикуйте файл с заполненным токеном.
+Создайте бота через [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-botfather-13e0.svg" alt="BotFather" align="middle">](https://t.me/BotFather) командой `/newbot`. Задайте `BOT_TOKEN` в локальной копии `config.py`. Не публикуйте файл с заполненным токеном.
 
 ## Настройки расписания
 
@@ -32,4 +32,4 @@ python main.py
 
 ## Структура проекта
 
-[<kbd>Запуск</kbd>](main.py) · [<kbd>Обработчики</kbd>](handlers/) · [<kbd>Клавиатуры</kbd>](keyboards/) · [<kbd>База данных</kbd>](database/) · [<kbd>Middleware</kbd>](middlewares/) · [<kbd>Утилиты</kbd>](utils/)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-zapusk-e2a0.svg" alt="Запуск" align="middle">](main.py) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-obrabotchiki-fffa.svg" alt="Обработчики" align="middle">](handlers/) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-klaviatury-1bb2.svg" alt="Клавиатуры" align="middle">](keyboards/) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-baza-dannyh-a8c5.svg" alt="База данных" align="middle">](database/) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-middleware-d09f.svg" alt="Middleware" align="middle">](middlewares/) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-utility-cdf2.svg" alt="Утилиты" align="middle">](utils/)
