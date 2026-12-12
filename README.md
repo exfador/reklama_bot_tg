@@ -4,17 +4,17 @@
 
 Настройте текст, интервал и длительность публикации через меню бота. Расписание хранится в локальной базе данных. Используйте бота только в чатах, где у вас есть разрешение на размещение рекламы.
 
-**[Установка](#установка-и-настройка)** · [Настройки](#настройки-расписания) · [Код](#структура-проекта)
+**[<kbd>Установка</kbd>](#установка-и-настройка)** · [<kbd>Настройки</kbd>](#настройки-расписания) · [<kbd>Код</kbd>](#структура-проекта)
 
 ## Установка и настройка
 
-Установите зависимости в отдельном окружении Python. В [requirements.txt](requirements.txt) закреплены версии aiogram, aiosqlite и python-dotenv.
+Установите зависимости в отдельном окружении Python. В [<kbd>requirements.txt</kbd>](requirements.txt) закреплены версии aiogram, aiosqlite и python-dotenv.
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-Создайте бота через [BotFather](https://t.me/BotFather) командой `/newbot`. Задайте `BOT_TOKEN` в локальной копии `config.py`. Не публикуйте файл с заполненным токеном.
+Создайте бота через [<kbd>BotFather</kbd>](https://t.me/BotFather) командой `/newbot`. Задайте `BOT_TOKEN` в локальной копии `config.py`. Не публикуйте файл с заполненным токеном.
 
 ## Настройки расписания
 
@@ -32,4 +32,4 @@ python main.py
 
 ## Структура проекта
 
-[Запуск](main.py) · [Обработчики](handlers/) · [Клавиатуры](keyboards/) · [База данных](database/) · [Middleware](middlewares/) · [Утилиты](utils/)
+[<kbd>Запуск</kbd>](main.py) · [<kbd>Обработчики</kbd>](handlers/) · [<kbd>Клавиатуры</kbd>](keyboards/) · [<kbd>База данных</kbd>](database/) · [<kbd>Middleware</kbd>](middlewares/) · [<kbd>Утилиты</kbd>](utils/)
